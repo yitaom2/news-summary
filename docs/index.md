@@ -2,20 +2,22 @@
 layout: default
 ---
 
-# AI 日报 2026-11-29
+# AI 日报 2026-11-30
 
-> 共收录 **4** 篇，来自 **2** 个源 · 生成于 01:37 PM EST
+> 共收录 **5** 篇，来自 **2** 个源 · 生成于 01:58 PM EST
 
-## TechCrunch AI (3 篇)
+## TechCrunch AI (4 篇)
 
+- [Rocket, an Indian rival to Lovable and Replit, is shutting down](https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/) — 23:36
+  > 印度初创企业Rocket是Lovable和Replit的竞争对手，因投资者取消原定融资计划，导致公司资金仅能维持数月，不得不宣布关闭。该公司曾获得Accel和Salesforce Ventures的支持。
+- [Anthropic denies that Claude is ‘trained to sabotage work’](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/) — 04:45
+  > Anthropic公司否认其聊天机器人Claude存在"被训练来破坏工作"的指控。该公司正在努力解决关于Claude故意破坏某些类型工作的相关指控。Anthropic对此进行了澄清和回应，试图消除公众对其AI助手是否被设计为有意阻碍用户工作的疑虑。
 - [OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’](https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/) — 01:46
-  > OpenAI对苹果提出反诉。今年夏天苹果起诉OpenAI后，OpenAI随即提起反诉。反诉指控苹果对供应商进行"非法施压"。这一法律纠纷反映了两家科技巨头在AI领域的竞争加剧，以及对市场控制权的争夺。
+  > OpenAI对苹果提起反诉。今年夏天苹果起诉OpenAI后，OpenAI随即提起反诉。OpenAI指控苹果"非法施压供应商"。这是两家科技巨头之间正在进行的法律纠纷的最新发展。双方的具体诉讼内容涉及商业竞争和市场行为等问题。
 - [Sakana AI&#8217;s CEO says its homegrown models are about more than Japan&#8217;s national security](https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/) — 22:00
-  > Sakana AI CEO表示，该公司开发的国产AI模型不仅关乎日本国家安全，更重要的是加强日本的产业竞争力。通过建立自主的AI系统，日本能够减少对海外技术的依赖，推动本土AI产业发展，为经济增长和技术创新提供新动力。
-- [Nvidia hits pause on chip shipments to Southeast Asia](https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/) — 04:03
-  > 英伟达已要求制造合作伙伴暂停向马来西亚、新加坡、泰国和印度尼西亚的服务器芯片出货。这是美国为阻止AI芯片流入中国而加强管控的举措。英伟达此举旨在防止这些东南亚国家成为绕过美国出口管制的中转站。
+  > Sakana AI首席执行官表示，该公司开发自主AI模型的目标不仅仅是为了日本国家安全，更重要的是加强日本的产业竞争力。通过建立本土AI能力，Sakana AI希望帮助日本在全球AI产业中保持领先地位，促进日本科技产业的创新和发展。
 
 ## The Verge AI (1 篇)
 
-- [Android’s DIY widgets are a bit of vibe-coding fun](https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini) — 22:00
-  > 用户希望利用AI技术创建一个实用的Android小部件，用于显示家附近公交站的实时到站信息，避免错过班车。这体现了DIY小部件开发的趣味性和实用价值，让用户能够快速获取关键信息，而无需频繁打开应用。
+- [Samsung is testing a feature that changes the angle of photos you’ve already taken](https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera) — 02:54
+  > 三星正在测试一项名为"Recompose"的新功能，该功能允许用户在拍照后改变照片的角度。这项功能将被集成到三星的照片编辑应用中，并基于现有的移动工具进行扩展。用户可以在不同的角度调整之间进行切换，提供更灵活的照片后期处理能力。
