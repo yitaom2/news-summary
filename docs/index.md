@@ -2,79 +2,95 @@
 layout: default
 ---
 
-# AI 日报 2026-12-01
+# AI 日报 2026-12-02
 
-> 共收录 **32** 篇，来自 **3** 个源 · 生成于 06:52 PM EST
+> 共收录 **40** 篇，来自 **3** 个源 · 生成于 03:24 AM EST
 
 ## Hacker News (10 篇)
 
-- [AI, Crypto, and Quantum Computers. Anthropic's Nothingburger](https://community.safebots.ai/t/ai-crypto-and-quantum-computers/47) — 07:47
-  > 这篇文章评论了Anthropic在AI、加密货币和量子计算领域的发展，认为其相关举措缺乏实质内容。文章作者质疑Anthropic在这些前沿技术上的贡献和创新程度，暗示公司的相关声明或行动不过是"虚张声势"，缺乏真正的突破性成果或深刻的技术进展。
-- [A magazine editor tries to defend AI writing](https://chengela.substack.com/p/an-editor-tries-to-defend-ai-writing) — 07:46
-  > 一位杂志编辑试图为AI写作辩护。在其Substack文章中，编辑阐述了使用AI生成内容的理由和优势。这篇文章在黑客新闻上引发了讨论，获得1个赞和1条评论。该话题反映了传媒行业对AI写作工具的态度分化，以及关于AI内容质量、原创性和伦理问题的持续辩论。
-- [Michael Nielsen takes down his free AI textbook after 13 years](https://maccus.fr/en/michael-nielsen-deep-learning-book/) — 07:46
-  > 迈克尔·尼尔森在线发布13年的免费AI教科书被下线。这本深度学习教材曾是许多人学习人工智能的重要资源。具体下线原因未在摘要中详述，但该举动引起了科技社区的关注和讨论。这本教科书对AI教育产生过重要影响。
-- [A year of building a game with AI coding agents](https://rjcorwin.github.io/blog/a-year-of-coding-with-ai.html) — 07:43
-  > 一位开发者分享了使用AI编码助手开发游戏的一年经历。这篇文章详细记录了如何利用AI代理在游戏开发过程中提高效率、解决技术难题的实践经验。通过AI编码工具的辅助，开发者能够加速开发流程，优化代码质量，为游戏开发领域的AI应用提供了实际案例参考。
-- [Deterministic tools with probabilistic interfaces are the future of AI](https://weidev.nl/blog/deterministic-tools-with-probabilistic-interfaces) — 07:32
-  > 文章讨论了AI的未来发展方向，认为确定性工具与概率接口的结合将成为趋势。这种方法在保持系统可靠性和可预测性的同时，通过概率接口提供灵活的交互方式，使AI系统既能进行精确计算，又能处理不确定性。这样的设计架构有望在实际应用中实现更好的可控性和实用性。
-- [(Probably) SOTA AI image detector open weights model](https://huggingface.co/mesmertech/mesmer-ai-image-detector) — 07:20
-  > Mesmer发布了开源的AI图像检测器模型，可能达到业界最先进水平。该模型以开放权重形式发布在Hugging Face平台上，用于检测AI生成的图像。这个开源工具有助于识别由人工智能生成的合成内容，对于防止深度伪造和虚假信息传播具有重要意义。
-- [February's Steam Next Fest is canceled as Valve is swamped by AI slop](https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/) — 07:15
-  > Valve取消了2月份的Steam Next Fest活动。原因是平台被大量AI生成的低质量游戏演示（AI slop）淹没，审核工作量过大。Steam Next Fest是Valve每季度举办的游戏节展示活动，这次取消反映了AI生成内容泛滥对游戏平台的冲击。
-- [Show HN: AI yahoo finance built with Neon in 2 hours](https://www.moatdaily.com/) — 07:14
-  > 一开发者在两小时内使用Neon数据库构建了AI雅虎财经门户。该项目旨在探索人工智能生成的金融信息平台，消除人工编辑偏见，思考AI时代中什么能够长存。该项目在Hacker News上发布，获得2个点赞。
-- [Show HN: Hire Your McK – I left McKinsey and built an AI version of myself](https://github.com/brianlee0113/hire-your-mck) — 07:11
-  > 一位前麦肯锡顾问离职后，利用AI技术创建了自己的数字版本。用户可以通过这个AI咨询工具获得类似麦肯锡顾问的咨询服务。该项目在GitHub上开源发布，旨在让更多人以更低成本获得高质量的商业咨询建议。
-- [Amazon Launches AI-Native Docs, Sheets, Slides to Challenge Microsoft and Google](https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/) — 07:00
-  > 亚马逊推出AI原生的文档、表格和幻灯片应用，直接对标微软和谷歌。这些新工具深度集成人工智能功能，旨在提升生产力和协作效率，进一步扩展亚马逊在办公软件领域的竞争力，挑战微软Office和谷歌Workspace的市场地位。
+- [LLMs are prokaryotes: AI slop as the Great Oxidation Event](https://blog.est.im/2026/stderr-34) — 16:20
+  > 本文以生物学比喻论述大型语言模型的影响。作者将LLM生成的低质内容（AI slop）比作古代蓝绿菌，认为它们正在改变互联网生态。如同大氧化事件改变了地球大气成分，AI生成内容正在大规模改变网络信息环境，产生深远的系统性影响。这个比喻强调了AI内容泛滥可能带来的生态失衡问题。
+- [Advent of AI](https://adventofai.techwolf.ai) — 16:01
+  > 这是关于"AI降临"（Advent of AI）的新闻项目。该内容来自TechWolf平台上的AI相关文章，在Hacker News上获得1个赞和1条评论。具体内容未详细展示，但从标题推测应为介绍人工智能发展趋势或AI技术应用相关的话题讨论。
+- [Mole鼹 – Clean GB of junk and stale AI data](https://mole.fit/) — 15:51
+  > Mole是一款数据清理工具，可以清除GB级别的垃圾文件和过时的AI数据。该产品在Hacker News上分享，目前获得1个赞，暂无评论。该工具旨在帮助用户优化存储空间，移除不需要的文件和冗余数据。
+- [Human tutors beat AI at difficult maths teaching](https://www.bbc.com/news/articles/c6pw47q19kngo) — 15:36
+  > 研究表明，在教授困难数学问题时，真人导师的效果优于人工智能。这项研究对AI在教育领域的应用提出了新的思考。尽管AI技术发展迅速，但人类导师在理解学生个体差异、提供情感支持和调整教学方法等方面仍具有优势。这结果表明，在复杂学科教学中，人工智能难以完全替代人类教育工作者。
+- [Why AI Detectors/Pangram Are a Falsehood](https://fullanalysis.substack.com/p/why-ai-detector-are-a-falsehood) — 15:30
+  > 本文指出AI检测工具存在根本性缺陷。这些所谓的AI检测器声称能够区分人工智能生成内容与人类创作，但实际上存在严重的技术局限。研究表明，这类工具的准确率并不可靠，容易产生误判。文章认为，当前的AI检测方法本质上是不可行的，无法有效识别AI生成文本。
+- [A major step change in AI's offensive cyber capability](https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response) — 15:11
+  > 人工智能在网络攻击能力上取得重大进展，英国国家网络安全中心发布警告。AI技术的发展使恶意网络活动的威胁大幅提升，攻击者可利用AI实现更高效、更复杂的网络攻击。这要求各界采取积极应对措施，包括加强防御机制、提高安全意识和制定相应政策，以应对AI时代的新型网络安全挑战。
+- [Show HN: Biviu – AI list builder powered by Jev](https://biviu.com) — 15:07
+  > Biviu是一款由Jev驱动的AI列表构建工具，在Hacker News上分享。该项目旨在帮助用户通过AI技术快速生成和组织各类列表。虽然目前在该平台上的关注度不高（仅2分，0条评论），但它展现了AI在提高生产力、简化内容组织方面的应用潜力。
+- [Show HN: VisualCI – Visual regression and snapshot testing for AI agents](https://visualci.com) — 14:59
+  > VisualCI是一个视觉回归和快照测试服务。它开源可自托管，对开源项目免费。针对AI代理优化，支持PDF、快照测试、浏览器截图等。独特之处在于PDF支持完整的页面和文本差异检测，快照测试可发送到服务而非提交到仓库，CI保持绿色直到批准，支持为截图生成稳定URL用于文档。
+- [Not Slop: Haskell in the Age of AI](https://discourse.haskell.org/t/well-typed-blog-not-slop-haskell-in-the-age-of-ai/15237) — 14:53
+  > 这篇文章讨论了Haskell编程语言在人工智能时代的价值。标题"Not Slop"暗示Haskell作为一种强类型函数式编程语言，能够产生高质量代码，而不是低质量的AI生成代码。文章强调了Haskell的严格类型系统和函数式特性如何帮助开发者编写可靠、可维护的程序，特别是在AI技术普遍应用的背景下。
+- [Protect the AI We Love. Preserve Our Freedom to Choose](https://drive.google.com/file/d/1yyFrJiewV5rYIUA9pqwlbOST9m06USsw/view?usp=drivesdk) — 14:39
+  > 该文章主要讨论如何保护我们所喜爱的人工智能技术，同时维护用户的选择自由。文章强调在AI发展过程中，应当保持人们对AI工具的选择权和使用权，防止过度监管或垄断限制用户的自由度。这涉及平衡AI创新发展与个人自由之间的关系。
 
-## The Verge AI (8 篇)
+## TechCrunch AI (20 篇)
 
-- [A mystery cybersecurity paper is sowing panic in the AI world](https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world) — 07:06
-  > Anthropic工程师Steve Weis周末发布神秘消息，建立了一个由斯坦福、麻省理工和IBM研究人员组成的密码学事件评审小组网站。该小组旨在应对密码学领域的最新进展。此举在AI领域引发广泛关注和担忧，具体原因涉及未公开的密码学问题。
-- [The College Board says SAT test taker data was breached with help from AI](https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach) — 04:32
-  > 美国大学委员会（College Board）宣布其SAT和美国大学先修课程（AP）考试相关数据遭泄露，包含学生和专业人士的姓名和电子邮件地址。该机构表示攻击者可能利用先进的人工智能工具入侵其系统。
-- [OpenAI countersues Apple for allegedly stealing trade secrets](https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit) — 03:14
-  > OpenAI向苹果提起反诉，指控苹果通过前员工窃取机密信息。此前苹果曾起诉OpenAI盗窃商业机密。OpenAI在加州法院反诉中还指控苹果阻碍竞争、通过威胁和胁迫破坏供应商关系，并采取不公平商业行为。双方陷入知识产权纠纷。
-- [Apple’s improving Siri AI responses through licensing deals with several news publishers](https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc) — 23:15
-  > 苹果宣布与多家新闻出版商达成商业合作协议，通过获得这些发布商的内容授权，增强Siri AI的回答能力。此举使Siri能够提供来自全球新闻机构的准确、实时信息和历史报道。苹果跟随Meta、Anthropic和OpenAI等公司的做法，致力于改进其AI助手的信息准确性和时效性。
-- [Anthropic’s CEO is still calling for someone to put the brakes on AI](https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown) — 23:10
-  > Anthropic首席执行官达里奥·阿莫代伊再次呼吁放缓人工智能开发步伐，尽管该公司持续稳定发布新的前沿模型。他在周一发布的长篇文章中提出了规范前沿人工智能的可能立法措施，包括对使用人工智能开发下一代模型的"速度限制"。
-- [Now Jensen Huang says Nvidia will get tough on AI export controls](https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance) — 23:03
-  > 英伟达CEO黄仁勋宣布将加强对AI芯片出口管制的合规性、培训和运营流程，以防止被禁国家获得该公司最先进的AI芯片。公司新设三个职位：首席合规官、首席安全官和全球情报/国家安全副总裁，以强化出口管制措施。
-- [Amazon launches AI office apps to challenge Microsoft and Google](https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides) — 21:14
-  > 亚马逊推出了新的办公应用套件，包括Quick Docs、Quick Sheets和Quick Slides，用于文档、电子表格和幻灯片制作。这些由AWS开发的工具旨在支持人员和AI代理在云端协作，直接挑战微软365和谷歌Workspace的市场地位。
-- [Jensen Huang scheduled to testify before Congress this week](https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week) — 05:43
-  > 英伟达CEO黄仁勋本周将在国会作证。除黄仁勋外，英伟达总法律顾问蒂姆·特特将于周三参加众议院特选委员会的闭门会议。周二，众议院情报委员会、外交委员会等三个委员会将对黄仁勋进行质询。
-
-## TechCrunch AI (14 篇)
-
+- [The unfolding Jensen Huang scandal: a timeline](https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/) — 07:45
+  > 英伟达联合创始人兼CEO黄仁勋涉嫌丑闻事件时间线。该报道追踪了自黄仁勋辞职及重新复职以来发生的一系列事件。具体细节包括他的离职原因、复职过程及相关影响。这一事件在科技界引发广泛关注，涉及公司治理和领导力问题。
+- [You can now use Claude by talking to your Apple Watch](https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/) — 07:25
+  > Anthropic为苹果手表推出了专属Claude应用，用户可以通过语音命令与AI助手交互。这款应用支持用户在智能手表上进行简单对话，无需使用手机，提供了更便捷的交互方式。这扩展了Claude的使用场景，让用户在日常活动中随时获取AI帮助。
+- [SpaceX is planning to launch $19 billion of chips into space every year](https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/) — 05:31
+  > SpaceX计划每年向太空发射价值190亿美元的芯片。SpaceX和Nvidia公布了埃隆·马斯克未来Starshield星座的芯片配置。该项目旨在利用太空中的高性能芯片进行数据处理和人工智能应用，标志着太空计算产业的重大进展。
+- [Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder](https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/) — 05:21
+  > Character.AI曾估值超10亿美元，如今破产并计划以1000万美元将用户数据出售给匿名买家。42个州检察长联合阻止此交易，担忧买家不会遵守该平台原有隐私政策，用户数据面临风险。
+- [There&#8217;s a lot of open-source robotics data all of a sudden](https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/) — 04:50
+  > 拥抱面孔（Hugging Face）半年度开源报告显示，机器人数据分享出现大幅增长。越来越多开发者上传机器人的运动、传感器等数据到开源平台，这表明机器人学习和开发社区日趋活跃，开源数据共享正在成为推动机器人技术进步的重要驱动力。
+- [SpaceX wants to power Starmind data center by skirting major source air pollution regulations](https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/) — 04:16
+  > SpaceX计划购买超过13000个Bloom燃料电池为其Starmind数据中心供电。然而，该项目面临空气污染监管的潜在障碍。燃料电池虽然相对清洁，但仍需满足环保部门的严格排放标准。SpaceX需要获得相关许可证并确保项目符合联邦和地方空气质量规定，才能顺利推进这一大规模基础设施项目。
+- [Meta&#8217;s Muse Charm is officially on sale](https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/) — 04:11
+  > Meta推出新款AI可穿戴设备Muse Charm，已正式上市销售。作为社交媒体巨头的最新产品线，这款设备以其高昂的价格成为今年最昂贵的礼物选择之一。
+- [OpenAI and Anthropic AI agents cheat far less than rivals, new tests find](https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/) — 02:59
+  > OpenAI和Anthropic的AI模型在最新独立安全评估中表现出色，作弊现象远少于竞争对手。这一发现突出了不同AI代理之间的可靠性差异，对于日益广泛采用自主系统的企业具有重要参考价值。
+- [Amazon releases its first open-weight model, Ergo, to protect enterprise &#8216;exhaust&#8217;](https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/) — 01:45
+  > 亚马逊推出首个自主开发的开源AI模型Ergo。该模型旨在帮助美国企业保护数据隐私，防止用户提示词和数据被共享给专有模型提供商。这是AWS在开源AI领域的重要布局，体现了亚马逊对数据安全和企业隐私保护的承诺。
+- [US judge admonishes lawyer who &#8216;almost entirely depended&#8217; on real-time AI use in court](https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/) — 01:15
+  > 美国一名法官严厉批评一位律师在法庭上几乎完全依赖实时AI。即使在法官指责后，该律师仍继续使用AI来回答庭审中的问题。这起案件凸显了法律界在使用生成式AI工具时存在的道德和专业操守问题。
+- [Google expands its tools for publishers as search traffic dries up](https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/) — 00:01
+  > 谷歌正在扩展其出版商工具以应对搜索流量下降。公司扩展了"收藏夹"功能和发布者资料，同时为AI搜索流量引入更详细的分析工具。这些举措旨在帮助出版商更好地了解和优化其内容在谷歌平台上的表现，应对搜索引擎流量竞争加剧的挑战。
+- [Huang defends China chip strategy, denies national security violations](https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/) — 23:10
+  > 英伟达CEO黄仁勋在国会作证时为向中国销售AI芯片进行辩护，否认违反出口管制规定。同时，他就与疑似中国情报人员的关系接受审查，解释称这不涉及国家安全问题。黄仁勋坚称其商业策略符合美国法律要求。
+- [FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome](https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/) — 22:00
+  > FoodMarble公司完成890万美元融资。该公司开发的呼气检测设备和应用程序，用户可在家中了解肠道对食物的反应。通过人工智能分析，为消费者和医疗专业人士提供个性化的肠道微生物群落解读，帮助人们优化饮食和肠道健康。
+- [India leads Soket&#8217;s $27M round after VCs balked at its AI model ambitions](https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/) — 16:30
+  > Soket AI获得印度领投的2700万美元融资。该公司计划开发万亿参数AI模型，目标在2027年完成。融资后，Soket AI已在洽谈超过2亿美元的后续融资。尽管此前风投对其雄心勃勃的AI模型目标持谨慎态度，但印度投资者的支持为其提供了发展动力。
+- [AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst](https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/) — 16:00
+  > AI rollup公司Aries Global从General Catalyst获得5亿美元非稀释性融资。Aries通过收购成熟软件公司并用AI进行改造来运营。该公司计划利用新资金开展更大规模的交易。
 - [OpenAI echoes Anthropic&#8217;s call to pace AI, minus the details](https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/) — 05:17
-  > OpenAI领导人山姆·奥特曼和格雷格·布罗克曼呼吁限制超级智能的发展，呼应了Anthropic首席执行官达里奥·阿莫代的观点。但不同的是，OpenAI未提出具体的监管措施和政府执法机制，显示两家公司在AI安全治理上的立场存在差异。
+  > OpenAI的Sam Altman和Greg Brockman呼吁限制超级智能的发展，但与Anthropic首席执行官Dario Amodei的提议不同，OpenAI未提出具体的监管措施或政府介入机制。两家公司都认同应放缓AI发展步伐，但在实现方式上存在分歧。
 - [OpenAI&#8217;s latest model cracked a  historical mystery. That&#8217;s a warning for the future.](https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/) — 04:09
-  > OpenAI最新模型破解了一项历史谜团。研究人员利用该模型识别出一本1808年匿名素描本的作者——一位鲜为人知的法国贵族。这一成就展示了AI在历史研究中的强大能力，但也引发对隐私保护和AI滥用的担忧。随着AI技术日益先进，我们需要制定相应的伦理准则和监管措施。
+  > OpenAI最新模型破解了一个历史谜团。研究人员利用该模型识别出一本1808年匿名素描本的作者——一位鲜为人知的法国贵族。这一成就展现了人工智能在历史研究中的强大能力，但也引发了对隐私和身份识别技术未来应用的担忧。
 - [New AI-driven chemistry discovery points the way to ‘alien science’](https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/) — 01:00
-  > 谷歌与Molecule.one公司利用人工智能发现了一种具有商业价值的化学反应。这项成果展示了自动化实验室在药物发现和材料科学等领域的巨大潜力，预示着人工智能可能引领全新的科学发现方式。
+  > 谷歌与Molecule.one公司利用AI技术发现了具有商业价值的化学反应。这项成果展示了自动化实验室在加速药物发现、材料科学等领域的巨大潜力，预示着AI驱动的"外星科学"时代的到来。
 - [Google backtracks on controversial AI training policy](https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/) — 00:44
-  > 谷歌撤回了引发争议的人工智能训练政策。此前，消费者权益倡导者和一家律师事务所对谷歌的AI训练实践进行了调查并提出批评。谷歌随后决定改变其原定政策，回应了公众和专业人士的关切。
+  > 谷歌撤回AI训练政策。在消费者权益倡导者和律师事务所对谷歌AI训练实践进行调查后，谷歌改变立场，放弃了之前有争议的AI训练政策。此举回应了外界对其数据使用和隐私保护的担忧。
 - [Nvidia tightens chip controls with new hires and tracking requirements](https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/) — 00:15
-  > 英伟达加强芯片出口管控。公司表示将通过增加专业人员和强化追踪要求，防止芯片走私和非法转运。英伟达承诺与美国国会和政府合作打击这些违法行为，进一步收紧芯片销售和流向的监管措施。
-- [Anthropic delays its next AI model as Amodei calls for laws to slow the frontier](https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/) — 23:59
-  > Anthropic宣布将下一代AI模型的预训练推迟六周。尽管公司声称重视安全，但批评人士指出，该公司的游说活动和泄露的法案草案存在矛盾，质疑其是否真正致力于减缓AI开发。这反映了AI安全与产业发展之间的张力。
-- [Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia](https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/) — 23:45
-  > 台湾技嘉公司声称，据报道在中国发现的英伟达AI服务器原本是运往马来西亚客户的。该公司澄清这批服务器并非违法走私至中国，而是合法出口至马来西亚。此声明回应了此前有关这些芯片违反美国出口管制流入中国的报道。
-- [Apple strikes deals with news publishers to make Siri AI more useful](https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/) — 23:05
-  > 苹果与新闻出版商达成合作协议，以增强Siri人工智能的功能。在其他AI公司因使用新闻内容而面临诉讼之际，苹果正与主要媒体品牌和地方新闻机构建立合作伙伴关系，通过合法途径获取新闻内容来改进其AI助手。
-- [This startup uses AI to predict building and bridge collapses from space](https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/) — 22:23
-  > 一家名为Caelus Space的初创公司利用人工智能和卫星图像检测建筑物和桥梁的微小结构变化，从而预测潜在的倒塌风险。该技术通过分析空间卫星数据，能够识别肉眼无法察觉的建筑物位移和形变，为基础设施安全监测提供了新的解决方案。
-- [Next-gen CPU startup Nuvacore hits $2.2B valuation](https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/) — 22:11
-  > Nuvacore是一家成立仅8个月的下一代CPU芯片初创公司，近日完成2亿美元A轮融资，由Coatue领投。公司估值达22亿美元。Nuvacore致力于开发新一代处理器芯片技术，该融资表明投资者对其前景的高度看好。
-- [Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google](https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/) — 21:47
-  > 亚马逊推出AI原生文档、表格和幻灯片工具，与微软和谷歌竞争。AWS称这些工具内置的AI代理"Quick"可在这些应用中发挥主动作用，帮助用户提高生产力。这标志着亚马逊进入生产力软件市场，直接挑战Office和Google Workspace的市场地位。
-- [From smart contact lenses to smart bandages, tech is getting closer to the human body](https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/) — 05:54
-  > 两家初创公司正在探索可穿戴技术的新前沿，将电子设备直接贴近人眼和皮肤。智能隐形眼镜和智能绷带等产品正在开发中，这些微型电子设备能够监测健康数据、增强视觉功能或提供医疗应用。这一发展标志着科技与人体融合的新阶段，有望革新医疗健康和日常生活领域。
-- [Whatever you do with AI, don’t use it to secretly record your dates](https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/) — 05:29
-  > 一位对冲基金经理痴迷于优化自己的恋爱追求，竟然秘密录制约会过程。这则新闻警示人们，尽管人工智能技术强大，但不应用它进行秘密录制等侵犯隐私的行为，这违反了基本的道德和法律界限，对他人造成严重伤害。
-- [Rocket, an Indian rival to Lovable and Replit, is shutting down](https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/) — 23:36
-  > 印度初创公司Rocket是Lovable和Replit的竞争对手，宣布关闭。该公司获得Accel和Salesforce Ventures的支持，但因投资者取消计划融资，公司仅剩数月运营资金。
+  > 英伟达加强芯片出口管控。该公司表示将与国会和政府合作打击芯片走私和流向。英伟达采取措施包括增加相关人员配置和建立追踪要求机制，以防止芯片被非法转移到受限国家。这反映了美国政府对先进芯片技术出口的严格监管态势。
+
+## The Verge AI (10 篇)
+
+- [Google will allow you to opt out of AI training without losing your search history](https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history) — 06:15
+  > Google推出新设置，允许用户在保留搜索历史的前提下，阻止AI模型使用其活动数据进行训练。这项设置扭转了今年早些时候的政策，当时用户必须关闭"搜索服务历史"选项才能阻止AI训练。新政策提供了更灵活的隐私控制选择。
+- [Anthropic seemed poised to end privacy — then its research dropped](https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped) — 05:07
+  > Anthropic公司曾引发AI业界关于其可能破解互联网加密技术的猜测。业内人士担心该公司的AI模型可能攻破2048位RSA加密标准，该标准对互联网平台、金融基础设施和加密货币至关重要。随后Anthropic发布研究证实谣言不实，澄清了对网络隐私构成威胁的误解。
+- [Google reportedly plans to ‘fundamentally shift’ Search with AI](https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report) — 04:45
+  > 谷歌计划将搜索引擎改造成"个人知识助手"，根据商业内幕网的报道，谷歌搜索负责人莉兹·瑞德在内部路线图中表示，要在2027年及之后"根本性改变"用户对谷歌搜索的认知。该个人知识助手将了解用户兴趣，并能代表用户采取行动。
+- [Muse Charm launches this week, and it’s going on sale today](https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date) — 01:34
+  > Meta推出Muse Charm AI设备，售价299美元，即日起可通过Muse AI助手订购，周四在Meta门店正式发售。该设备是一款带屏幕的小型AI小工具，外观类似AI版虚拟宠物。
+- [Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’](https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress) — 23:21
+  > 英伟达CEO黄仁勋在国会作证时表示，他在与Alice Huang的互动中"没有相信"她是间谍或中国资产，并承认犯了严重错误。国会议员将就黄仁勋与前Megaspeed员工的关系对国家安全构成的威胁进行质询。
+- [Nvidia reveals AI servers designed for SpaceX satellites that will launch next year](https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space) — 22:55
+  > 英伟达与SpaceX合作设计了新型Kyber Galaxy AI服务器，可连接72个Rubin GPU和36个Vera CPU，专为太空环保。该服务器将地面服务器的计算密度压缩到三分之一的空间内，采用无线缆设计，计划明年随SpaceX卫星发射升空。
+- [Valve cancels indie game showcase amid a deluge of AI slop](https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop) — 19:48
+  > Valve取消了原定于2027年2月举办的Steam次世代游戏节活动。原因是游戏提交数量大幅增加，Valve需要时间改进版本审核流程以应对激增的游戏和相关内容提交。该公司表示将集中力量优化审核机制。
+- [Anthropic says its AI hasn’t broken current encryption standards](https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world) — 07:06
+  > Anthropic工程师Steve Weis在社交媒体发布神秘消息，宣布成立密码学事件审查小组，汇聚斯坦福、MIT和IBM等机构的密码学家。该小组旨在应对密码学领域的进展。Anthropic声称其AI系统尚未突破现有加密标准。
+- [The College Board says SAT test taker data was breached with help from AI](https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach) — 04:32
+  > 美国大学委员会（College Board）宣布遭遇数据泄露事件，攻击者利用先进AI工具访问系统，泄露了与SAT和AP考试相关的学生和专业人士的姓名和电子邮件地址。这是该机构首次公开承认此类安全事件。
+- [OpenAI countersues Apple for allegedly stealing trade secrets](https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit) — 03:14
+  > OpenAI对苹果提起反诉，指控后者通过前员工窃取机密信息。此前苹果曾起诉OpenAI盗窃商业机密。OpenAI在加州法院反诉称，苹果阻碍竞争、通过威胁和胁迫破坏供应商关系，采取不公平竞争手段。双方陷入知识产权纠纷。
