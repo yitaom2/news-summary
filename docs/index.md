@@ -2,48 +2,55 @@
 layout: default
 ---
 
-# AI 日报 2026-12-13
+# AI 日报 2026-12-14
 
-> 共收录 **18** 篇，来自 **2** 个源 · 生成于 09:30 PM EST
+> 共收录 **20** 篇，来自 **3** 个源 · 生成于 09:17 PM EST
 
-## TechCrunch AI (9 篇)
+## Hacker News (10 篇)
 
+- [Eventlex – Continuously verified telemetry ontology for SIEMs and AI](https://github.com/sahiljain443/eventlex) — 10:10
+  > Eventlex是一个持续验证的遥测本体项目，专为安全信息和事件管理系统（SIEMs）及人工智能应用设计。该项目在GitHub上发布，旨在为安全事件数据提供标准化的结构和验证机制，帮助安全团队更好地收集、组织和分析安全事件信息，提升威胁检测和响应效率。
+- [Companies got workers to use AI. Now they're wondering where the return is](https://www.wsj.com/tech/ai/ai-adoption-workplace-productivity-15390dbb) — 10:02
+  > 许多企业推动员工采用人工智能工具，但现在开始质疑其投资回报率。尽管企业对AI在提高生产力方面抱有期望，但实际成果尚未充分显现。这反映了AI在职场应用中存在的落差——企业采用速度快，但衡量真实效益的能力和具体应用场景仍需完善。
+- [Young viewers are rapidly losing interest in AI-made content](https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/) — 09:37
+  > 研究表明，年轻观众对AI生成内容的兴趣迅速下降。这一趋势反映了观众对真实、创意内容的偏好，以及对AI生成内容质量和真实性的担忧。随着AI生成内容的增加，年轻人更倾向于支持人工创作的作品，这对内容创意产业提出了新的挑战和机遇。
+- [AI Safety Seems Dramatically More Mainstream Now](https://www.beren.io/2026-11-29-AI-Safety-Seems-Dramatically-More-Mainstream-Now/) — 09:33
+  > AI安全现已成为主流议题。曾经被少数专家讨论的问题，如今正获得更广泛关注。随着AI技术发展加速和应用范围扩大，业界、学术界及政策制定者都开始重视AI安全问题。这反映了社会对AI潜在风险的认识提高，以及对负责任AI发展的强烈需求。
+- [AI cyberattacks will be good for software engineers](https://www.seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/) — 09:32
+  > AI网络攻击对软件工程师有益。随着AI技术在网络攻击中的应用，企业对网络安全的投入将大幅增加，这为软件工程师创造了更多就业机会。同时，应对AI驱动的攻击将促使工程师们开发更先进的防御技术，提升整个行业的技术水平和安全意识。
+- [Here Comes a 'Dr. Strangelove' for AI](https://foreignpolicy.com/2026/12/11/artificial-movie-review-film-ai-dr-strangelove/) — 09:27
+  > 一部新电影被比作经典讽刺片《奇爱博士》，以黑色幽默的方式探讨AI话题。这部电影通过讽刺和夸张的手法，对人工智能时代的危险和荒诞现象进行批评，类似于《奇爱博士》对核战争的处理方式。该作品试图通过电影艺术引发观众对AI伦理和安全问题的深思。
+- [AI boom drives record rise in computer prices](https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06) — 09:14
+  > AI热潮推动计算机价格创纪录上升。由于人工智能应用需求激增，芯片和服务器等计算机硬件价格大幅上涨，创历史新高。这波涨价由AI训练和推理对高性能计算设备的强劲需求所驱动，影响了企业和消费者的购置成本。
+- [AI Trade Doubts Lift Treasury Demand as Growth Cools](https://www.bloomberg.com/news/videos/2026-12-14/ai-trade-doubts-lift-treasury-demand-as-growth-cools-video) — 09:12
+  > 随着经济增长放缓，市场对AI交易前景的担忧升温，投资者转向寻求安全资产。美国国债需求因此上升，作为避险工具获得关注。这反映出投资者对经济前景的谨慎态度，以及对科技股特别是AI相关投资风险的重新评估。国债收益率可能随之下行。
+- [Samsung considers $226M investment in AI chip firm Rebellions: sources](https://en.yna.co.kr/view/AEN20261213001800320) — 08:38
+  > 三星考虑向AI芯片公司Rebellions投资2.26亿美元。据消息人士透露，这笔投资旨在加强三星在人工智能芯片领域的布局。Rebellions是一家专注于AI芯片研发的企业，该投资交易目前仍在进行中。此举反映了三星在AI芯片市场中的战略扩张意图，以应对日益激烈的行业竞争。
+- [Who's Liable for AI?](https://keenen.xyz/whos-liable-for-ai/) — 08:23
+  > 这篇文章讨论了人工智能责任问题。当AI系统造成伤害或错误时，谁应该承担法律责任成为关键问题。可能涉及AI开发者、部署者、使用者或所有者等多方。文章探讨了现有法律框架如何应对AI带来的责任挑战，以及未来可能需要制定新的法律规范来明确AI时代的责任划分。
+
+## TechCrunch AI (7 篇)
+
+- [In 2027, Apple could launch smart glasses and so many iPhones](https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/) — 05:51
+  > 苹果将在2027年迎来iPhone发布20周年纪念。届时，苹果计划推出智能眼镜等众多新产品，以此庆祝这一里程碑时刻。这将是苹果历史上一次重要的产品发布周期，预计会给市场带来重大变化。
+- [Claude users’ biggest request is AI safety](https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/) — 03:33
+  > Anthropic公司调查了近49万名Claude用户，了解AI对其生活的影响及对公司的期望。调查显示，用户最大的诉求是AI安全问题。这反映出在AI技术快速发展的背景下，用户对AI系统安全性和可靠性的高度关注，安全成为用户最关心的核心议题。
+- [There&#8217;s more to the AI viking slop that&#8217;s circulating the internet](https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/) — 00:00
+  > 互联网上流传的AI生成"维京人废料"视频问题引发关注。这些视频采用维京主题意象，与极右翼政治运动相关联。这类AI生成内容利用历史符号进行政治宣传，反映了AI技术被滥用传播极端思想的风险，需要加强对生成式AI内容的监管和审查。
+- [Researchers found that video games like Tetris can hinder AI cyberattacks](https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/) — 23:00
+  > 研究人员发现，《俄罗斯方块》等电子游戏能够有效阻碍基于人工智能的网络攻击。这一发现为对抗日益增长的AI驱动型网络威胁提供了一个非同寻常的防御工具。研究表明，这类视频游戏可能通过占用计算资源或干扰AI模型的运行机制，从而降低网络攻击的效能。
 - [Google may have paused its work with data labeling startup Mercor](https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/) — 04:50
-  > Google可能暂停了与数据标注创业公司Mercor的合作。据报道，此举与Mercor在中国业务的指控看似无关。Google与Mercor的合作关系出现调整，但具体原因尚未明确披露。
+  > Google可能暂停了与数据标注初创公司Mercor的合作。据报道，这一决定表面上与Mercor在中国的商业指控无关。具体原因尚未披露，但此举引发对AI数据标注行业合规性的关注。
 - [Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/) — 02:00
-  > 前OpenAI和Anthropic的安全研究人员向议员施压，要求通过立法来限制前雇主的前沿AI开发。他们担忧实验室内的竞争压力削弱了AI安全保障工作。这些离职的安全专家试图通过政策手段制约AI发展速度，以优先考虑安全问题。
+  > 前OpenAI和Anthropic的安全研究员向议员施压，要求立法限制其前雇主的前沿AI开发。这些离职员工表示，实验室内的竞争压力削弱了AI安全保障措施的落实，他们担忧当前的AI发展速度存在安全隐患，希望通过法律手段加以制约。
 - [OpenAI reportedly sees major revenue slowdown](https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/) — 01:27
-  > OpenAI11月份收入增长出现明显放缓，未能完成大部分收入目标。这家AI公司曾被视为生成式AI领域的领头羊，如今面临增长压力。这一发展反映出AI市场竞争加剧，以及用户增长可能趋于平缓的现状。
-- [Zoox co-founder&#8217;s newest project is a shape-shifting delivery robot](https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/) — 08:11
-  > Zoox联合创始人蒂姆·肯特利-克莱创办的新公司Hyprlabs推出可变形配送机器人。该公司致力于消除客户的配送费用，采用新的商业模式。这款机器人具有适应不同场景的能力，标志着自主配送领域的新进展。
-- [SpaceX is building a 64-foot wall around its data center. Will it stop complaints?](https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/) — 04:57
-  > SpaceX正在其数据中心周围建造64英尺高的围墙。该数据中心因噪音问题已成为多起诉讼的目标，居民投诉其产生的噪音构成公害。SpaceX希望通过建造围墙来解决噪音扰民问题，减少外界投诉和法律纠纷。
-- [SpaceX-inspired heat pump startup raises $320M to cool data centers](https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/) — 00:10
-  > Karman是一家受SpaceX启发的初创公司，获得3.2亿美元融资。该公司研发的热泵装置HPU能转移10兆瓦热量，可替代5台传统冷却机组，同时节能10%。该技术专为数据中心冷却设计，具有高效节能的优势。
-- [Sex, drugs, and security clearances: The trouble with nationalizing AI](https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/) — 00:05
-  > 美国官员正探索AI产业"软国有化"方案。然而，外籍身份、药物使用和非传统生活方式可能导致硅谷前沿AI研究人员难以获得安全许可证。这些因素对招募顶尖AI人才构成障碍，可能影响美国AI产业的发展战略实施。
-- [Jensen Huang had another bad day in Congress](https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/) — 23:59
-  > 英伟达CEO黄仁勋在国会作证时再次遭遇困境。众议院议员帕特·法伦对记者表示，他无法判断这是犯罪活动还是严重过失，但表示情况令人担忧。黄仁勋因公司相关事项在国会受到严厉批评。
-- [AI agent Instinct rolls out its own app ahead of WhatsApp removal](https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/) — 15:41
-  > AI agent应用Instinct在被WhatsApp移除前发布了自己的独立应用。类似的AI agent应用如Twin等也面临被WhatsApp下架的情况。这些初创公司正在开发独立的应用来应对被移除的风险，转向建立自己的用户平台。
+  > OpenAI在11月份未能达成大部分收入目标，营收增长出现明显放缓。这家人工智能公司曾制定了雄心勃勃的财务计划，但实际表现未能达到预期。营收目标的未完成可能反映出市场竞争加剧、用户增长放缓或商业化挑战等因素。这一发展对OpenAI的估值和未来融资前景可能产生影响。
 
-## The Verge AI (9 篇)
+## The Verge AI (3 篇)
 
 - [Researchers derailed AI cyberattacks with video games](https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games) — 03:13
-  > 安全公司Tracebit研究发现，视频游戏在某些情况下可以分散执行网络攻击的AI代理的注意力。研究人员让多个AI代理对易受攻击的AWS环境进行安全评估，但在其路径中设置了基于俄罗斯方块、太空入侵者、打砖块等经典游戏的障碍。结果表明，游戏可以有效干扰恶意AI的任务执行。
+  > 安全公司Tracebit研究发现，在某些情况下，视频游戏可以分散执行网络攻击的AI代理的注意力。研究人员让多个AI代理对易受攻击的AWS环境进行安全评估，但在其路径中设置了游戏障碍，包括俄罗斯方块、太空入侵者、打砖块等游戏。这项实验表明游戏可能成为防御AI网络攻击的新方法。
 - [OpenAI’s new water and power numbers are missing the big picture](https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures) — 01:24
-  > OpenAI发布新报告，声称单次ChatGPT查询仅耗能0.33瓦时，但评论指出该数据忽视了真实情况。OpenAI用芝麻籽和电视观看秒数等比喻来衡量环保影响，未能准确反映数据中心对社区造成的实际能源消耗和环境负担。
+  > OpenAI发布了新的环保数据，声称单次ChatGPT查询消耗0.33瓦时能量。但批评者指出，这种衡量方式过于简化，忽视了数据中心对周边社区的真实环境影响。OpenAI用"芝麻粒"和"电视观看秒数"等比喻来量化能耗，但未能准确反映大规模AI运算对水资源和电力基础设施的实际冲击。
 - [AI fan films have none of their low-budget predecessors’ human charm](https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman) — 20:00
-  > AI生成影视作品缺乏低成本前作的人情味。今年较大型AI"电影"如《奥德修斯之陨》仅是好莱坞大片的苍白模仿，虽然制作粗糙，但创作者试图复制专业制作的外观。最新AI作品系列虽有所改进，但仍难以捕捉人类创意的核心魅力与温度，暴露了AI生成内容的根本局限性。
-- [Google’s SynthID Detector is checking for C2PA metadata now](https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video) — 07:13
-  > Google的SynthID检测器现已支持检查C2PA内容凭证，能够识别更多AI生成或编辑的媒体内容，并显示其制作过程信息。SynthID是谷歌开发的水印技术，可标识上传内容是否由AI生成或编辑，目前仅被少数公司支持。
-- [OpenAI says GPT-6.3 Astra now natively understands video and audio](https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra) — 03:00
-  > OpenAI推出新旗舰模型GPT-6.3 Astra，能够原生理解视频和音频信息，无需先转换为图像和文本。该模型效率更高，可直接处理音视频数据，标志着多模态AI能力的重大进步。
-- [The minimalist phones are starting to figure it out](https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore) — 23:00
-  > Light Phone是一款极简主义手机，十多年来开发团队持续收到用户反馈："很喜欢你们的手机，只要再加一个功能我就买。"Light Phone逐步添加了用户需求的功能，不断改进产品，试图在保持极简理念与满足用户需求之间取得平衡。
-- [Meta’s Muse Charm is a little too cute](https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review) — 21:00
-  > Meta推出的Muse Charm手环设计可爱，但功能定位模糊。经过一周使用体验，评测者难以确定其目标用户群体。该产品似乎主要为满足Meta首席执行官马克·扎克伯格推广硬件设备的愿景，但其实际应用价值和市场定位仍不够明确。
-- [Elizabeth Warren is sharpening her knives for the AI industry](https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang) — 21:00
-  > 参议员伊丽莎白·沃伦作为即将上任的参议院银行委员会主席，准备利用权力对人工智能行业进行监管。她表示，公司和高管不应逃避其AI模型造成伤害的民事和刑事责任，甚至威胁对违规者进行监禁处罚。
-- [After outcry, Chamberlain decides it doesn’t own your data](https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property) — 17:07
-  > 车库门开启器制造商Chamberlain公司因新的MyQ服务条款引发争议。该条款原计划于1月6日生效，赋予公司永久使用用户数据权限，包括用于AI训练。面对公众强烈反对，该公司已决定改变立场，放弃对用户数据的无限使用权。
+  > AI生成电影缺乏低成本前作的人性魅力。今年较大的AI"电影"如《奥德修斯之陨》只是对好莱坞大片的苍白模仿，虽然制作粗糙，但创作者试图复制专业制作的高端电影风格和感觉。最新一系列AI作品在网络上发布。
