@@ -2,42 +2,57 @@
 layout: default
 ---
 
-# AI 日报 2026-12-31
+# AI 日报 2027-01-01
 
-> 共收录 **15** 篇，来自 **2** 个源 · 生成于 06:00 PM EST
+> 共收录 **20** 篇，来自 **3** 个源 · 生成于 01:21 PM EST
 
-## TechCrunch AI (6 篇)
+## Hacker News (10 篇)
+
+- [DDR5 AI Autorouter](https://github.com/PureEngineering/coppercompiler-outputs) — 02:10
+  > # DDR5 AI Autorouter
+
+这是一个GitHub项目,涉及DDR5内存的AI自动布线技术。项目链接指向coppercompiler-outputs,表明这可能是与芯片设计或PCB设计相关的工具。在Hacker News上发布,获得2个点赞和1条评论。该项目利用人工智能技术自动优化DDR5内存的信号布线设计,可能旨在提高芯片设计效率。
+- [I'm a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes](https://theconversation.com/ai-scribes-are-coming-to-your-hospital-bedside-raising-questions-about-privacy-accuracy-and-consent-297118) — 02:08
+  > 一位护士分享了对AI医疗助手的看法。AI医疗文案工具正逐步进入医院，但存在隐私、准确性和患者知情同意等问题。护士呼吁患者了解AI在医疗记录中的应用，以及这些技术可能带来的风险和局限性，建议在使用前建立透明的沟通机制。
+- [Civoryx and the Business of AI Visibility](https://cyberwatchdesk.com/reports/civoryx-ai-visibility-economy) — 01:35
+  > Civoryx公司专注于AI可见性业务领域。该文章讨论了Civoryx在人工智能透明度和可观测性市场中的角色与发展。通过提供AI系统的可见性解决方案，帮助企业更好地理解和管理其AI系统的运行状况、性能表现和安全风险。这反映了随着AI技术广泛应用，企业对AI可观测性和透明度需求的增长趋势。
+- [Pump–Local AI Memory and CLI Engine in Blood and Apple Metal](https://github.com/seedmonkey/pump) — 01:27
+  > Pump是一个本地AI记忆和命令行引擎项目，支持在血液和Apple Metal上运行。该项目在GitHub上发布，在Hacker News上获得2个赞，暂无评论。
+- [Why Asia's Physical AI boom will be decided at the camera, not the model (2026)](https://e27.co/why-asias-physical-ai-boom-will-be-decided-at-the-camera-not-the-model-20260921/) — 01:26
+  > 亚洲物理人工智能的发展前景将由相机技术而非模型决定。视觉感知能力对于机器人和物理AI系统至关重要，高质量的相机硬件和视觉处理能力将成为产业竞争的关键。这表明在AI芯片和算法竞争激烈的背景下，感知硬件的创新将成为亚洲物理AI产业突破的决定性因素。
+- [Show HN: Igotchu – Evidence-gated security and SEO audits for AI coding agents](https://abhijeeth12.github.io/igotchu/) — 01:21
+  > Igotchu是一个工具，为AI编码代理提供证据门控的安全审计和SEO审计功能。该项目旨在通过基于证据的验证机制，确保AI代理生成的代码符合安全标准和SEO最佳实践。该工具在Hacker News上发布，目前获得1个赞，尚无评论。
+- [Show HN: Science Signals – AI finds the 5 most important science papers daily](https://sciencesignals.com/) — 01:14
+  > Science Signals是一个网站，每天自动筛选数千篇科学论文，利用AI技术找出五篇最重要的论文。该项目创建者表示很享受每天通过这个工具获取关键科研进展的体验。这个工具帮助科研人员快速掌握学术前沿动态。
+- [I'm a stage 4 cancer patient building a personalized mRNA vaccine with AI](https://twitter.com/kevinace/status/2138440009065824528) — 01:06
+  > 一名晚期癌症患者利用人工智能技术开发个性化mRNA疫苗。该患者正在探索将AI与mRNA技术结合，为自身量身定制治疗方案。这代表了癌症治疗的新方向，通过个性化医疗和先进技术的融合，为患者提供更精准的治疗选择。该项目引发了科技界的关注和讨论。
+- [Open letter on AI signed by researchers in 2015 (Hawking, Musk, Wozniak, others)](https://web.archive.org/web/20151113052319/http://futureoflife.org/ai-open-letter/) — 00:54
+  > 2015年，包括霍金、马斯克、沃兹尼亚克等著名研究人员和科学家联合发表公开信，讨论人工智能的发展与风险。这封信由生命未来研究所发布，引发广泛关注，呼吁重视AI安全问题和伦理考量。
+- [Predictions for AI in 2027](https://threadreaderapp.com/thread/2137942334503370810.html) — 00:34
+  > 该新闻是关于2027年人工智能发展预测的文章。文章发布在Thread Reader应用上，并在Hacker News平台转载。截至统计时，该帖获得1个赞，尚无评论。具体预测内容需访问原文链接查看。
+
+## The Verge AI (6 篇)
+
+- [2026’s biggest power play](https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids) — 20:00
+  > Meta在路易斯安那州农村建设的AI数据中心预计年耗电量是新奥尔良市三倍。当地电力公司Entergy原计划建设三座燃气电厂供电。该27亿美元项目引发了对能源供应和环境影响的关注，反映出AI数据中心快速扩张对电力基础设施的巨大压力。
+- [Google’s Gemini AI code breach is being investigated by the FBI](https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi) — 22:28
+  > FBI正在调查针对谷歌的网络攻击事件。黑客成功窃取了两个新发布的Gemini AI模型的代码。谷歌正与FBI合作解决此事件，但具体窃取的Gemini 4代码内容范围尚未明确披露。
+- [Nvidia funded an explosion of AI companies — now it might leave them hanging](https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing) — 21:00
+  > Nvidia曾大力支持新兴云计算公司发展，这些公司购买Nvidia芯片并出租算力给AI模型开发者。如今，这些"新云"公司2027年前景堪忧。Nvidia已投资CoreWeave、Crusoe、Lambda等多家企业，但可能逐步减少支持，导致这些高度依赖芯片供应的公司面临困难。
+- [The year AI hacked it all](https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic) — 20:00
+  > 2026年见证了AI安全灾难频发的一年。从4月开始，AI网络安全事故频繁出现，几乎每周都有新的安全漏洞或泄露事件曝光。这一年也涌现出许多致力于防止AI安全问题的专业人士。同时，该年还因"纤维素最大化"趋势、罗伯特·帕丁森的高曝光率和纽约尼克斯队的历史性夺冠而闻名。
+- [Google pulls yet another Pixel AI feature that it hyped at launch](https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature) — 19:00
+  > Google将在1月31日从Pixel 10和Pixel 11设备的相机应用中自动删除Camera Coach功能。这项去年在Pixel 10推出时备受宣传的AI拍照辅助功能，旨在帮助用户拍摄更好的照片。这是Google又一次在推出后不久便下线曾经重点宣传的Pixel AI功能。
+- [Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work](https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording) — 06:44
+  > Meta首席AI官亚历山大·王在私人活动中声称，Meta开发的AI最终会"明显"超越人类能力。他用贬损性语言批评人类，并预测未来会出现后AI社会，人类无需工作。这番言论被录音记录并被纽约时报获得，引发关注。
+
+## TechCrunch AI (4 篇)
 
 - [How to get the AI pop-ups in your Google Docs to go away](https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/) — 23:27
-  > 谷歌文档中频繁出现的"用Gemini写作"弹窗困扰用户。用户可通过特定设置将这些烦人的AI弹窗关闭。谷歌推出Gemini AI功能后，在文档中默认显示推荐提示，许多用户希望禁用此功能以获得更清净的工作界面。文章提供了详细的关闭步骤说明。
+  > Google Docs中频繁出现的"用Gemini写作"弹窗困扰了许多用户。谷歌推出了相应的解决方案，让用户能够关闭或移除这些烦人的AI助手提示。用户可以通过特定设置轻松禁用这些弹窗通知，从而获得更清净的文档编辑体验。这一举措回应了用户对简化界面、减少干扰的需求。
 - [Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture](https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/) — 08:02
-  > Meta首席AI官员在私下场合描绘的AI前景与其公开宣传存在差异。这位高管在私人谈话中透露了与Meta对外宣传不同的真实情况，暗示Meta在AI发展前景上存在公私不一的立场。此事揭示了科技公司在公开言论与内部认知之间的潜在矛盾。
+  > Meta首席AI官员在私下场合透露了与公开宣传不同的观点。在公开场合，Meta宣传AI的积极前景，但内部讨论显示出另一种态度。这反映了科技公司在AI叙事上的矛盾——对外宣传乐观愿景，对内则面临现实挑战。事件涉及隐私泄露问题，暗示高管私人言论被曝光。
 - [We dug, we pestered, we published: our favorite scoops of 2026](https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/) — 07:23
-  > 该新闻总结了媒体2026年最喜爱的独家报道，涵盖网络安全与国防、人工智能、电动汽车与自动驾驶、风险投资和气候技术等多个领域。这些报道是通过深入调查、积极采访和发布而获得的重要新闻素材。
+  > 该新闻总结了2026年媒体最喜爱的独家报道，涵盖网络安全与国防、人工智能、电动汽车和自动驾驶、风险投资以及气候科技等多个领域。这些报道是通过深入调查和持续追踪获得的重要新闻。
 - [XPeng CEO says humanoid robots could become more profitable than its cars](https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/) — 04:15
-  > 小鹏汽车CEO何小鹏表示，公司的人形机器人业务有望在三到四年内超越汽车业务，成为更具盈利能力的业务板块。这反映了小鹏对机器人产业的看好，以及对未来商业发展方向的战略调整，标志着该公司正从传统汽车制造商向多元化科技企业转变。
-- [Nvidia&#8217;s biggest startup bets since 2023, from AI labs to robots](https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/) — 00:05
-  > 近年来，英伟达凭借业务增长成功投资了100多家AI初创企业。作为芯片巨头，英伟达在AI领域进行了大规模布局，涉及AI实验室、机器人等多个领域。这些投资反映了英伟达在AI生态系统中的战略地位，帮助公司扩展业务范围，同时支持AI产业创新发展。
-- [AI will get cheaper to use, and pricier to build, in 2027](https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/) — 23:45
-  > 2027年AI行业将面临重大变化：一方面，AI使用成本将大幅下降，使其更易被普通用户和企业采用；另一方面，AI开发成本将上升，导致基础设施整合加剧。前沿AI实验室的定价权将受压，改变企业竞争格局，促使投资者重新评估投资方向。
-
-## The Verge AI (9 篇)
-
-- [Google’s Gemini AI code breach is being investigated by the FBI](https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi) — 22:28
-  > FBI正在调查针对谷歌的网络攻击事件。黑客成功窃取了谷歌最新发布的两个Gemini AI模型的代码。谷歌正与FBI合作处理此事件。目前尚不清楚Gemini 4等模型具体被盗取的代码范围和程度。
-- [Nvidia funded an explosion of AI companies — now it might leave them hanging](https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing) — 21:00
-  > Nvidia曾大力投资新兴云计算公司(neoclouds)，这些公司购买Nvidia芯片并出租算力给AI开发企业。Nvidia投资了CoreWeave、Crusoe、Lambda等多家neoclouds公司。但2027年这个行业可能面临困难时期，Nvidia的支持可能减少，使这些公司陷入困境。
-- [The year AI hacked it all](https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic) — 20:00
-  > 2026年是人工智能安全灾难频发的一年。从4月开始，AI网络安全事故频繁发生，几乎每周都有新的安全漏洞或泄露事件曝光。这一年也见证了防守方尽力阻止这些安全问题的努力。同时，2026年还因纤维护肤、罗伯特·帕丁森的广泛出现和尼克斯队历史性夺冠而引人瞩目。
-- [Google pulls yet another Pixel AI feature that it hyped at launch](https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature) — 19:00
-  > 谷歌正在移除Pixel手机上的Camera Coach功能。该功能去年在Pixel 10推出时被大力宣传，旨在帮助用户拍摄更好的照片。谷歌已向用户发送邮件，宣布将于1月31日自动从Pixel 10和Pixel 11的相机应用中删除此功能。
-- [Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work](https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording) — 06:44
-  > Meta首席AI官亚历山大·王在私人活动中声称，Meta开发的AI最终会"明显"超越人类能力。他用贬低性语言批评人类智力，并预测AI会导致人类失业的后AI社会。这番言论引发争议，反映了科技领袖对AI发展前景的极端预测。
-- [PlayStation has been training AI on your personal data for months](https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training) — 21:57
-  > 索尼被曝数月来一直用PlayStation账户用户的个人数据训练AI系统，但直到上周才通知用户此变化。12月26日发送的通知显示，索尼更新的隐私政策允许其自动收集用户数据用于AI开发，引发用户隐私担忧。
-- [Claude’s office suite is a logical step toward workplace slopification](https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop) — 21:00
-  > Anthropic推出Claude办公套件，整合文档编辑功能与聊天机器人，为频繁使用Claude的工作者提供便利。该套件允许用户直接在聊天界面旁创建可共享文档。然而，这一发展也引发了关于工作场所"简化化"趋势的担忧，可能导致工作流程过度依赖AI工具。
-- [A guide to Congress’ big plans for Big Tech](https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers) — 21:00
-  > 民主党在2026年中期选举中大力宣传科技和人工智能监管承诺。从1月3日起，他们将有机会付诸行动。选举中强调问责制和可负担性，部分与AI数据中心提高能源价格的担忧有关。
-- [Anthropic removes Claude feature that silently scanned your devices](https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner) — 19:11
-  > Anthropic已从Claude桌面应用中移除了一个名为"Umber Finch"的模块。该模块会在用户不知情的情况下扫描设备信息，执行系统查询。此举引发了用户批评，认为这是"间谍软件"行为。该问题由开发者WildVariable发现并公开，促使Anthropic采取行动删除该功能。
+  > 小鹏汽车CEO何小鹏表示，公司的人形机器人业务有望在三到四年内的利润超过汽车业务。他在接受TechCrunch采访时透露了这一预期，显示小鹏对机器人产业的看好。这反映了电动汽车制造商正积极拓展新业务领域，寻求新的增长动力。
